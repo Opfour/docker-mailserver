@@ -57,12 +57,6 @@
     
     
       
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
-        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
-      
     
     
       <link rel="stylesheet" href="../../../assets/css/customizations.css">
@@ -2714,6 +2708,7 @@
               <article class="md-content__inner md-typeset">
                 <a id="__skip" tabindex="-1"></a>
                 
+  
                   
 
   
@@ -2851,7 +2846,7 @@
 <p>After following the previous steps, restart DMS and run this command to have Dovecot index all existing mail for every account:</p>
 <div class="highlight"><pre><span></span><code>docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>mailserver<span class="w"> </span>doveadm<span class="w"> </span>index<span class="w"> </span>-A<span class="w"> </span>-q<span class="w"> </span><span class="s1">'*'</span>
 </code></pre></div>
-<p>The <code>-q</code> flag queues the work through the <code>indexer</code> service instead of running it in the foreground. You can watch progress in the Dovecot logs (<code>docker compose logs -f mailserver</code>). Once complete, you should be able to search your mail using the Dovecot FTS feature! <img alt="🎉" aria-hidden="true" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f389.svg" title=":tada:" /></p>
+<p>The <code>-q</code> flag queues the work through the <code>indexer</code> service instead of running it in the foreground. You can watch progress in the Dovecot logs (<code>docker compose logs -f mailserver</code>). Once complete, you should be able to search your mail using the Dovecot FTS feature! 🎉</p>
 </li>
 </ol>
 <p><strong>Maintenance</strong></p>
@@ -2994,6 +2989,8 @@ docker<span class="w"> </span>compose<span class="w"> </span><span class="nb">ex
 
 
                 
+  
+
               </article>
             </div>
           

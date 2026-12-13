@@ -57,12 +57,6 @@
     
     
       
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
-        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
-      
     
     
       <link rel="stylesheet" href="../assets/css/customizations.css">
@@ -3659,6 +3653,7 @@
               <article class="md-content__inner md-typeset">
                 <a id="__skip" tabindex="-1"></a>
                 
+  
                   
 
   
@@ -3821,7 +3816,7 @@ find<span class="w"> </span><span class="s2">"</span><span class="si">${</span><
 <p>Considering you want to delete all the e-mails received for <code>baduser@example.com</code>, add the following line to <code>docker-data/dms/config/postfix-virtual.cf</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="na">baduser@example.com devnull</span>
 </code></pre></div>
-<div class="admonition important">
+<div class="admonition tip">
 <p class="admonition-title">Important</p>
 <p>If you use a catch-all rule for the main/sub domain, you need another entry in <code>docker-data/dms/config/postfix-virtual.cf</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="na">@mail.example.com hello@example.com</span>
@@ -3904,7 +3899,7 @@ cat<span class="w"> </span>/tmp/docker-mailserver/user-patches.sh
 </code></pre></div>
 <p>You can do a lot of things with such a script. You can find an example <code>user-patches.sh</code> script here: <a href="https://github.com/hanscees/dockerscripts/blob/master/scripts/tomav-user-patches.sh">example <code>user-patches.sh</code> script</a>.</p>
 <p>We also have a <a href=".././config/advanced/override-defaults/user-patches/">very similar docs page</a> specifically about this feature!</p>
-<div class="admonition attention">
+<div class="admonition warning">
 <p class="admonition-title">Special use-case - patching the <code>supervisord</code> configuration</p>
 <p>It seems worth noting, that the <code>user-patches.sh</code> gets executed through <code>supervisord</code>. If you need to patch some supervisord config (e.g. <code>/etc/supervisor/conf.d/saslauth.conf</code>), the patching happens too late.</p>
 <p>An easy workaround is to make the <code>user-patches.sh</code> reload the supervisord config after patching it:</p>
@@ -4040,6 +4035,8 @@ chmod<span class="w"> </span><span class="m">0644</span><span class="w"> </span>
 
 
                 
+  
+
               </article>
             </div>
           
